@@ -1,65 +1,31 @@
-# Hi, I'm Rakibul Hasan! 👋
+# Rakibul Hasan
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?logo=linkedin&logoColor=white&style=flat&logoWidth=35)](https://www.linkedin.com/in/rakibul-hasan-514649130/)
-[![GitHub](https://img.shields.io/badge/-GitHub-black?logo=github&logoColor=white&style=flat&logoWidth=35)](https://github.com/rakibul15/)
-[![Email](https://img.shields.io/badge/-Email-red?logo=gmail&logoColor=white&style=flat&logoWidth=35)](mailto:rakib251193@gmail.com)
-[![LeetCode](https://img.shields.io/badge/-LeetCode-orange?logo=leetcode&logoColor=white&style=flat&logoWidth=35)](https://leetcode.com/rakibul15/)
+**Senior Frontend Engineer** · React, Next.js, TypeScript · Dhaka, Bangladesh · Open to relocating to Europe or Australia
 
----
+I build fast, maintainable frontends for large products. I'm designing the frontend architecture of a 499-route HRIS at US-Bangla Airlines. Before that, I led the frontend for CarryBee, a delivery platform with 35K+ merchants and 20M+ deliveries.
 
-## 👨‍💻 About Me
+[LinkedIn](https://www.linkedin.com/in/rakibul-hasan-514649130/) · [Email](mailto:rakib251193@gmail.com)
 
-I'm a **Senior Frontend Developer** from Bangladesh 🇧🇩 with over **6 years of experience** in building scalable, high-performance web applications. I specialize in **React.js**, **Next.js**, and **frontend architecture**, but I’m also diving into **Full-stack development** with **Node.js** and **Express.js**. I’m passionate about learning new technologies, solving challenging problems, and building impactful software.
+## Recent results
 
-- 💼 **Senior Frontend Developer** at **TechnoNext Software Ltd.**
-- 🌱 Exploring **backend development** and **cloud computing**.
-- 🚀 Constantly learning and growing through new projects and tech.
-- 🧩 In my free time, I contribute to **open-source**, **solve problems** on **LeetCode**, and read technical blogs.
-- 💬 Ask me about **React.js**, **Next.js**, **Node.js**, or **Web Development**. Let’s connect on [LinkedIn](https://www.linkedin.com/in/rakibul-hasan-514649130/) or reach out via email.
+- Cut the main bundle of a 499-route HRIS by 48% (2,135 KB → 1,110 KB) and reduced backend calls by 65%.
+- Cut order processing time by 25% by optimizing state management in CarryBee's delivery routing interface.
+- Fixed a production 504 Gateway Timeout by tracing it to oversized cookies holding permission arrays.
 
----
+## Projects
 
-## 🛠️ Languages and Tools
+| Project | What it shows | Stack |
+|---|---|---|
+| [Alo Archive](https://github.com/rakibul15/alo-archive) | Document-archive review app. A virtualized table returns filtered, sorted pages from 100,000 documents in 30–90 ms. Includes a WCAG AA colour-contrast check, unit tests and end-to-end tests | Next.js, TanStack Query, Zustand, Zod, Vitest, Playwright |
+| [ParcelGo](https://github.com/rakibul15/system-analysis-learning-game) · [play](https://parcelgo-system-design.vercel.app) | Learn system design by playing: 30 levels with simulators, an architecture builder and mock interviews. Works offline, in English and Bengali | React, Vite, TanStack Router, Zustand, PWA, Playwright |
+| [Job Tracker](https://github.com/rakibul15/job-tracker) | Tracks job applications stage by stage, with funnel, reply-rate and time-in-stage analytics built on an append-only event history | Next.js, Prisma, Postgres |
+| [Hotel SaaS](https://github.com/rakibul15/hotel-saas) | Multi-tenant hotel management: a 124-endpoint API, a staff dashboard and a guest booking app | Next.js, Go, PostgreSQL, Redis, Docker |
+| [Xai](https://github.com/rakibul15/xai-intelligence-workspace) · [live](https://xai-intelligence-workspace.vercel.app) | Scroll-driven product story with a 3D data cluster that reorganizes on a keypress | Next.js, GSAP, React Three Fiber |
 
-Here are the technologies and tools I frequently work with:
+## Stack
 
-| **Frontend**   | **Backend**     | **Tools**         | **Databases**     |  
-|----------------|-----------------|-------------------|-------------------|  
-| ![React](https://img.shields.io/badge/-React-20232A?logo=react&logoColor=61DAFB&style=flat&logoWidth=35) | ![Node.js](https://img.shields.io/badge/-Node.js-339933?logo=node.js&logoColor=white&style=flat&logoWidth=35) | ![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white&style=flat&logoWidth=35) | ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?logo=mongodb&logoColor=white&style=flat&logoWidth=35) |  
-| ![Next.js](https://img.shields.io/badge/-Next.js-000000?logo=nextdotjs&logoColor=white&style=flat&logoWidth=35) | ![Express.js](https://img.shields.io/badge/-Express.js-000000?logo=express&logoColor=white&style=flat&logoWidth=35) | ![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white&style=flat&logoWidth=35)  | ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?logo=mysql&logoColor=white&style=flat&logoWidth=35)  |  
-| ![Tailwind CSS](https://img.shields.io/badge/-Tailwind%20CSS-38B2AC?logo=tailwindcss&logoColor=white&style=flat&logoWidth=35)  | ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white&style=flat&logoWidth=35)  | ![GitLab](https://img.shields.io/badge/-GitLab-000000?logo=gitlab&logoColor=white&style=flat&logoWidth=35)  |   |  
-| ![Chakra UI](https://img.shields.io/badge/-Chakra%20UI-319795?logo=chakraui&logoColor=white&style=flat&logoWidth=35)  | ![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white&style=flat&logoWidth=35)  | ![Postman](https://img.shields.io/badge/-Postman-FF6C37?logo=postman&logoColor=white&style=flat&logoWidth=35)  |   |  
-| ![Redux](https://img.shields.io/badge/-Redux-764ABC?logo=redux&logoColor=white&style=flat&logoWidth=35)  |   | ![WebStorm](https://img.shields.io/badge/-WebStorm-000000?logo=webstorm&logoColor=white&style=flat&logoWidth=35)  |   |  
-| ![Zustand](https://img.shields.io/badge/-Zustand-ff6e02?logo=zustand&logoColor=white&style=flat&logoWidth=35)  |   | ![VSCode](https://img.shields.io/badge/-VSCode-007ACC?logo=visualstudiocode&logoColor=white&style=flat&logoWidth=35)  |   |  
+TypeScript · React · Next.js · TanStack Query · Zustand · Redux · Tailwind CSS · shadcn/ui · WebSocket · Jest · Vitest · Playwright
 
----
+## How I work
 
-## 💡 My Work Philosophy
-
-I believe in writing clean, maintainable, and efficient code while focusing on user experience and scalability. I take pride in delivering solutions that are easy to understand and easy to maintain. Collaboration is key to success, and I enjoy working with diverse teams to build impactful software. 
-
----
-
-## 📂 Open Source & Contributions
-
-I actively contribute to open-source projects, solve coding challenges on [LeetCode](https://leetcode.com/rakibul15/), and enjoy sharing my knowledge with others. Feel free to check out my repositories for various coding projects, contributions, and learning resources.
-
-- 🌱 [LeetCode Solutions](https://leetcode.com/u/rhrakib/)
-- 📂 [My GitHub Repositories](https://github.com/rakibul15)
-
----
-
-## 🤝 Let’s Connect
-
-💬 I’m always excited to discuss new ideas, collaborate on interesting projects, or talk about technology. Feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/rakibul-hasan-514649130/) or reach out via email at [rakib251193@gmail.com](mailto:rakib251193@gmail.com). I look forward to hearing from you!
-
----
-
-## 📍 Current Focus Areas
-
-- Backend development with **Node.js** and **Express.js**
-- Building scalable web applications with **React.js** and **Next.js**
-- Exploring **cloud computing** and **DevOps** for scalable deployments
-- Learning about **microservices architecture** and **CI/CD pipelines**
-
----
+Feature-Sliced Design, code splitting and virtualization for performance. I use Claude for development, and every generated change passes type checks, tests and code review before it merges.
