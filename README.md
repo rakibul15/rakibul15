@@ -4,7 +4,7 @@
 
 I build fast, maintainable frontends for large products. I'm designing the frontend architecture of a 499-route HRIS at US-Bangla Airlines. Before that, I led the frontend for CarryBee, a delivery platform with 35K+ merchants and 20M+ deliveries.
 
-[LinkedIn](https://www.linkedin.com/in/rakibul-hasan-514649130/) · [Email](mailto:rakib251193@gmail.com)
+[Portfolio](https://rakibulhasan-portfolio-dev.vercel.app) · [LinkedIn](https://www.linkedin.com/in/rakibul-hasan-514649130/) · [Email](mailto:rakib251193@gmail.com)
 
 ## Recent results
 
@@ -16,6 +16,7 @@ I build fast, maintainable frontends for large products. I'm designing the front
 
 | Project | What it shows | Stack |
 |---|---|---|
+| [Frontend Lab](https://rakibulhasan-portfolio-dev.vercel.app/lab) · [code](https://github.com/rakibul15/portfolio-website) | 16 step-through visualizers of how React, Next.js and the browser behave (event loop, Next.js caching, React Fiber re-renders, Server Components boundary), plus algorithms and data structures | Next.js, TypeScript, Framer Motion |
 | [Alo Archive](https://github.com/rakibul15/alo-archive) | Document-archive review app. A virtualized table returns filtered, sorted pages from 100,000 documents in 30–90 ms. Includes a WCAG AA colour-contrast check, unit tests and end-to-end tests | Next.js, TanStack Query, Zustand, Zod, Vitest, Playwright |
 | [ParcelGo](https://github.com/rakibul15/system-analysis-learning-game) · [play](https://parcelgo-system-design.vercel.app) | Learn system design by playing: 41 levels with simulators, an architecture builder and mock interviews. Works offline, in English and Bengali | React, Vite, TanStack Router, Zustand, PWA, Playwright |
 | [Job Tracker](https://github.com/rakibul15/job-tracker) | Tracks job applications stage by stage, with funnel, reply-rate and time-in-stage analytics built on an append-only event history | Next.js, Prisma, Postgres |
