@@ -1,31 +1,32 @@
 # Rakibul Hasan
 
-**Senior Frontend Engineer** · React, Next.js, TypeScript · Dhaka, Bangladesh · Open to relocating to Europe or Australia
+**Senior Frontend Engineer** · React, Next.js, TypeScript · Dhaka, Bangladesh · open to relocation
 
-I build fast, maintainable frontends for large products. I'm designing the frontend architecture of a 499-route HRIS at US-Bangla Airlines. Before that, I led the frontend for CarryBee, a delivery platform with 35K+ merchants and 20M+ deliveries.
+I build large, data-heavy web apps and care about how they behave at scale:
+rendering cost, bundle size, and an architecture a team can keep changing.
 
-[Portfolio](https://rakibulhasan-portfolio-dev.vercel.app) · [LinkedIn](https://www.linkedin.com/in/rakibul-hasan-514649130/) · [Email](mailto:rakib251193@gmail.com)
+- **Now:** Senior Software Engineer at US-Bangla Airlines, designing the frontend
+  architecture of a 499-route HRIS. Cut its main bundle by 48% (2,135 KB → 1,110 KB)
+  and its backend calls by 65%.
+- **Before:** led the frontend of CarryBee at TechnoNext, a delivery platform with
+  35K+ merchants and 20M+ deliveries: real-time order tracking, virtualized tables
+  for 1K–10K-row datasets, bulk order import. Earlier, the frontend of the travel
+  platforms FirstTrip, TripLover and TakeTrip.
 
-## Recent results
+## Featured
 
-- Cut the main bundle of a 499-route HRIS by 48% (2,135 KB → 1,110 KB) and reduced backend calls by 65%.
-- Cut order processing time by 25% by optimizing state management in CarryBee's delivery routing interface.
-- Fixed a production 504 Gateway Timeout by tracing it to oversized cookies holding permission arrays.
-
-## Projects
-
-| Project | What it shows | Stack |
-|---|---|---|
-| [Frontend Lab](https://rakibulhasan-portfolio-dev.vercel.app/lab) · [code](https://github.com/rakibul15/portfolio-website) | 16 step-through visualizers of how React, Next.js and the browser behave (event loop, Next.js caching, React Fiber re-renders, Server Components boundary), plus algorithms and data structures | Next.js, TypeScript, Framer Motion |
-| [Alo Archive](https://github.com/rakibul15/alo-archive) · [live](https://alo-archive.vercel.app) | Document-archive review app. A virtualized table returns filtered, sorted pages from 100,000 documents in 30–90 ms. Includes a WCAG AA colour-contrast check, unit tests and end-to-end tests | Next.js, TanStack Query, Zustand, Zod, Vitest, Playwright |
-| [ParcelGo](https://github.com/rakibul15/system-analysis-learning-game) · [play](https://parcelgo-system-design.vercel.app) | Learn system design by playing: 41 levels with simulators, an architecture builder and mock interviews. Works offline, in English and Bengali | React, Vite, TanStack Router, Zustand, PWA, Playwright |
-| [Job Tracker](https://github.com/rakibul15/job-tracker) | Tracks job applications stage by stage, with funnel, reply-rate and time-in-stage analytics built on an append-only event history | Next.js, Prisma, Postgres |
-| [Xai](https://github.com/rakibul15/xai-intelligence-workspace) · [live](https://xai-intelligence-workspace.vercel.app) | Scroll-driven product story with a 3D data cluster that reorganizes on a keypress | Next.js, GSAP, React Three Fiber |
+| Project | What it is |
+|---|---|
+| [Frontend Lab](https://github.com/rakibul15/portfolio-website) | 16 step-through visualizers: event loop, React Fiber, RSC boundary, Next.js caching layers, Core Web Vitals, plus interview patterns in TypeScript and Go |
+| [Job Tracker](https://github.com/rakibul15/job-tracker) | Next.js 16 + Prisma app where an append-only stage history drives the funnel analytics; Vitest suite and CI. [Live demo](https://job-tracker-three-ashen.vercel.app) |
+| [Hotel SaaS](https://github.com/rakibul15/hotel-saas) | Multi-tenant hotel platform: a Go API with two Next.js 16 front ends |
 
 ## Stack
 
-TypeScript · React · Next.js · TanStack Query · Zustand · Redux · Tailwind CSS · shadcn/ui · WebSocket · Jest · Vitest · Playwright
+- **Daily:** TypeScript, React, Next.js, TanStack Query, Zustand, Tailwind CSS, Feature-Sliced Design
+- **Testing:** Jest, Vitest, Playwright
+- **Also:** Node.js, Go, PostgreSQL, Docker
 
-## How I work
+## Contact
 
-Feature-Sliced Design, code splitting and virtualization for performance. I use Claude for development, and every generated change passes type checks, tests and code review before it merges.
+[LinkedIn](https://www.linkedin.com/in/rakibul-hasan-514649130/) · [rakib251193@gmail.com](mailto:rakib251193@gmail.com)
