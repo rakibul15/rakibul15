@@ -17,7 +17,7 @@ I build fast, maintainable frontends for large products. I'm designing the front
 | Project | What it shows | Stack |
 |---|---|---|
 | [Alo Archive](https://github.com/rakibul15/alo-archive) | Document-archive review app. A virtualized table returns filtered, sorted pages from 100,000 documents in 30–90 ms. Includes a WCAG AA colour-contrast check, unit tests and end-to-end tests | Next.js, TanStack Query, Zustand, Zod, Vitest, Playwright |
-| [ParcelGo](https://github.com/rakibul15/system-analysis-learning-game) · [play](https://parcelgo-system-design.vercel.app) | Learn system design by playing: 30 levels with simulators, an architecture builder and mock interviews. Works offline, in English and Bengali | React, Vite, TanStack Router, Zustand, PWA, Playwright |
+| [ParcelGo](https://github.com/rakibul15/system-analysis-learning-game) · [play](https://parcelgo-system-design.vercel.app) | Learn system design by playing: 41 levels with simulators, an architecture builder and mock interviews. Works offline, in English and Bengali | React, Vite, TanStack Router, Zustand, PWA, Playwright |
 | [Job Tracker](https://github.com/rakibul15/job-tracker) | Tracks job applications stage by stage, with funnel, reply-rate and time-in-stage analytics built on an append-only event history | Next.js, Prisma, Postgres |
 | [Hotel SaaS](https://github.com/rakibul15/hotel-saas) | Multi-tenant hotel management: a 124-endpoint API, a staff dashboard and a guest booking app | Next.js, Go, PostgreSQL, Redis, Docker |
 | [Xai](https://github.com/rakibul15/xai-intelligence-workspace) · [live](https://xai-intelligence-workspace.vercel.app) | Scroll-driven product story with a 3D data cluster that reorganizes on a keypress | Next.js, GSAP, React Three Fiber |
